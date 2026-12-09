@@ -1,0 +1,52 @@
+{
+ "neural": {
+  "results": [
+   {
+    "title": "How AI teams evaluate retrieval quality",
+    "url": "https://blog.example/eval-retrieval",
+    "publishedDate": "2026-03-14T00:00:00.000Z",
+    "text": "Teams evaluate retrieval with labelled query sets and recall@k. Freshness and source diversity matter for agentic search.",
+    "highlights": [
+     "Teams evaluate retrieval with labelled query sets and recall@k."
+    ]
+   },
+   {
+    "title": "Search APIs for agents: a buyer's guide",
+    "url": "https://guide.example/search-apis",
+    "publishedDate": "2026-02-02T00:00:00.000Z",
+    "text": "Agent builders compare latency, content extraction and freshness. Neural search handles vague intent better than keywords.",
+    "highlights": [
+     "Agent builders compare latency, content extraction and freshness."
+    ]
+   }
+  ],
+  "costDollars": {
+   "total": 0.005
+  }
+ },
+ "keyword": {
+  "results": [
+   {
+    "title": "Search APIs for agents: a buyer's guide",
+    "url": "https://guide.example/search-apis",
+    "publishedDate": "2026-02-02T00:00:00.000Z",
+    "text": "Agent builders compare latency, content extraction and freshness.",
+    "highlights": [
+     "Agent builders compare latency, content extraction and freshness.."
+    ]
+   },
+   {
+    "title": "recall@k explained",
+    "url": "https://docs.example/recall-at-k",
+    "publishedDate": "2025-12-01T00:00:00.000Z",
+    "text": "Recall@k measures how many relevant documents appear in the top k results.",
+    "highlights": [
+     "Recall@k measures how many relevant documents appear in the top k results.."
+    ]
+   }
+  ],
+  "costDollars": {
+   "total": 0.005
+  }
+ }
+}

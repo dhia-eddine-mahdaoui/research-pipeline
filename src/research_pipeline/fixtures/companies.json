@@ -1,0 +1,267 @@
+{
+ "northwind": {
+  "name": "Northwind Robotics",
+  "domain": "northwind-robotics.example",
+  "facets": {
+   "product": {
+    "results": [
+     {
+      "title": "Northwind Robotics | Autonomous pallet movers for warehouses",
+      "url": "https://northwind-robotics.example",
+      "publishedDate": "2026-03-01T00:00:00.000Z",
+      "text": "Northwind Robotics builds autonomous pallet movers for mid-size warehouses. Its fleet software plans routes across mixed human and robot traffic.",
+      "highlights": [
+       "Northwind Robotics builds autonomous pallet movers for mid-size warehouses."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "funding": {
+    "results": [
+     {
+      "title": "Northwind Robotics raises $42 million Series B",
+      "url": "https://news.example/northwind-series-b",
+      "publishedDate": "2026-02-10T00:00:00.000Z",
+      "text": "Northwind Robotics raised $42 million in a Series B round led by Halden Ventures. The company will expand its fleet software team.",
+      "highlights": [
+       "Northwind Robotics raised $42 million in a Series B round led by Halden Ventures."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "hiring": {
+    "results": [
+     {
+      "title": "Robotics Software Engineer - Northwind Robotics",
+      "url": "https://jobs.ashbyhq.com/northwind/1",
+      "publishedDate": "2026-04-02T00:00:00.000Z",
+      "text": "Northwind Robotics is hiring. We have 14 open roles across engineering and field deployment.",
+      "highlights": [
+       "Northwind Robotics is hiring."
+      ]
+     },
+     {
+      "title": "Field Deployment Engineer - Northwind Robotics",
+      "url": "https://jobs.ashbyhq.com/northwind/2",
+      "publishedDate": "2026-04-05T00:00:00.000Z",
+      "text": "Join our team deploying robot fleets at customer sites in the UK and Germany.",
+      "highlights": [
+       "Join our team deploying robot fleets at customer sites in the UK and Germany.."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "news": {
+    "results": [
+     {
+      "title": "Northwind Robotics opens UK depot",
+      "url": "https://news.example/northwind-uk",
+      "publishedDate": "2026-05-12T00:00:00.000Z",
+      "text": "Northwind Robotics opened a depot near Reading to support European customers.",
+      "highlights": [
+       "Northwind Robotics opened a depot near Reading to support European customers.."
+      ]
+     },
+     {
+      "title": "Northwind Robotics partners with a major 3PL",
+      "url": "https://news.example/northwind-3pl",
+      "publishedDate": "2026-03-20T00:00:00.000Z",
+      "text": "Northwind Robotics signed a multi-site agreement with a third-party logistics provider.",
+      "highlights": [
+       "Northwind Robotics signed a multi-site agreement with a third-party logistics provider.."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   }
+  },
+  "similar": {
+   "results": [
+    {
+     "title": "Dockline Automation - warehouse AMRs",
+     "url": "https://dockline.example",
+     "publishedDate": "2026-01-01T00:00:00.000Z",
+     "text": "Dockline sells autonomous mobile robots for docks.",
+     "highlights": [
+      "Dockline sells autonomous mobile robots for docks.."
+     ]
+    },
+    {
+     "title": "Palletwise",
+     "url": "https://palletwise.example",
+     "publishedDate": "2026-01-01T00:00:00.000Z",
+     "text": "Palletwise offers robotic pallet handling.",
+     "highlights": [
+      "Palletwise offers robotic pallet handling.."
+     ]
+    }
+   ],
+   "costDollars": {
+    "total": 0.005
+   }
+  }
+ },
+ "lumen": {
+  "name": "Lumen Grid",
+  "domain": "lumengrid.example",
+  "facets": {
+   "product": {
+    "results": [
+     {
+      "title": "Lumen Grid | Forecasting software for distribution grids",
+      "url": "https://lumengrid.example",
+      "publishedDate": "2026-03-01T00:00:00.000Z",
+      "text": "Lumen Grid provides forecasting and congestion software for electricity distribution network operators. It ingests smart-meter and weather data.",
+      "highlights": [
+       "Lumen Grid provides forecasting and congestion software for electricity distribution network operators."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "funding": {
+    "results": [
+     {
+      "title": "Lumen Grid closes seed round",
+      "url": "https://news.example/lumen-seed",
+      "publishedDate": "2025-11-18T00:00:00.000Z",
+      "text": "Lumen Grid secured $6.5 million in seed funding led by Fenwick Climate Capital to grow its utility pilots.",
+      "highlights": [
+       "Lumen Grid secured $6.5 million in seed funding led by Fenwick Climate Capital to grow its utility pilots.."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "hiring": {
+    "results": [
+     {
+      "title": "Careers - Lumen Grid",
+      "url": "https://lumengrid.example/careers",
+      "publishedDate": "2026-04-01T00:00:00.000Z",
+      "text": "Lumen Grid is a small team. We're hiring a founding data engineer.",
+      "highlights": [
+       "Lumen Grid is a small team."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "news": {
+    "results": [
+     {
+      "title": "Lumen Grid wins grid-flex pilot with regional operator",
+      "url": "https://news.example/lumen-pilot",
+      "publishedDate": "2026-04-22T00:00:00.000Z",
+      "text": "Lumen Grid will forecast feeder congestion for a regional distribution operator in a 12-month pilot.",
+      "highlights": [
+       "Lumen Grid will forecast feeder congestion for a regional distribution operator in a 12-month pilot.."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   }
+  },
+  "similar": {
+   "results": [
+    {
+     "title": "Voltmesh",
+     "url": "https://voltmesh.example",
+     "publishedDate": "2026-01-01T00:00:00.000Z",
+     "text": "Voltmesh does grid analytics.",
+     "highlights": [
+      "Voltmesh does grid analytics.."
+     ]
+    }
+   ],
+   "costDollars": {
+    "total": 0.005
+   }
+  }
+ },
+ "tessellate": {
+  "name": "Tessellate Health",
+  "domain": "tessellate-health.example",
+  "facets": {
+   "product": {
+    "results": [
+     {
+      "title": "Tessellate Health | Clinical trial matching for hospitals",
+      "url": "https://tessellate-health.example",
+      "publishedDate": "2026-03-01T00:00:00.000Z",
+      "text": "Tessellate Health matches patients to clinical trials using structured record data. Hospitals integrate it with their existing EHR.",
+      "highlights": [
+       "Tessellate Health matches patients to clinical trials using structured record data."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "funding": {
+    "results": [
+     {
+      "title": "Tessellate Health announces $18 million Series A",
+      "url": "https://news.example/tessellate-a",
+      "publishedDate": "2026-01-27T00:00:00.000Z",
+      "text": "Tessellate Health announced an $18 million Series A led by Orchard Bio Partners.",
+      "highlights": [
+       "Tessellate Health announced an $18 million Series A led by Orchard Bio Partners.."
+      ]
+     }
+    ],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "hiring": {
+    "results": [],
+    "costDollars": {
+     "total": 0.005
+    }
+   },
+   "news": {
+    "results": [],
+    "costDollars": {
+     "total": 0.005
+    }
+   }
+  },
+  "similar": {
+   "results": [
+    {
+     "title": "Trialmatch Labs",
+     "url": "https://trialmatch.example",
+     "publishedDate": "2026-01-01T00:00:00.000Z",
+     "text": "Trialmatch Labs automates trial enrolment.",
+     "highlights": [
+      "Trialmatch Labs automates trial enrolment.."
+     ]
+    }
+   ],
+   "costDollars": {
+    "total": 0.005
+   }
+  }
+ }
+}
